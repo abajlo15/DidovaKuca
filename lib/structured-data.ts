@@ -4,9 +4,26 @@ import { SITE_URL } from "@/lib/site";
 
 const JSON_LD_ID = `${SITE_URL}/#vacation-rental`;
 const MIN_SCHEMA_IMAGES = 8;
+const MAX_OCCUPANCY = 6;
 
 const siteDescription =
   "Apartman Didova Kuća u Arbanasima, Zadar – 120 m², privatno dvorište, parking i 2 minute hoda do mora.";
+
+/** Google VacationRental amenityFeature.name values (English). */
+const AMENITY_FEATURES = [
+  "ac",
+  "beachAccess",
+  "childFriendly",
+  "crib",
+  "heating",
+  "kitchen",
+  "microwave",
+  "ovenStove",
+  "patio",
+  "tv",
+  "washerDryer",
+  "wifi",
+] as const;
 
 function toAbsoluteUrl(path: string): string {
   return path.startsWith("http") ? path : `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
@@ -46,6 +63,14 @@ function buildSchemaImages(): string[] {
   return images.length > 0 ? images : [logoUrl];
 }
 
+function buildAmenityFeatures() {
+  return AMENITY_FEATURES.map((name) => ({
+    "@type": "LocationFeatureSpecification" as const,
+    name,
+    value: true,
+  }));
+}
+
 export function buildVacationRentalJsonLd() {
   const { contact, streetAddress, city, postalCode, addressRegion, name, brandName } = propertyData;
   const coordinates = contact.coordinates;
@@ -59,7 +84,7 @@ export function buildVacationRentalJsonLd() {
     "@type": "VacationRental",
     "@id": JSON_LD_ID,
     identifier: JSON_LD_ID,
-    additionalType: "https://schema.org/Apartment",
+    additionalType: "Apartment",
     name,
     url: SITE_URL,
     description: siteDescription,
@@ -81,7 +106,7 @@ export function buildVacationRentalJsonLd() {
     },
     containsPlace: {
       "@type": "Accommodation",
-      additionalType: "https://schema.org/Apartment",
+      additionalType: "EntirePlace",
       name: `${brandName} – apartman`,
       numberOfBedrooms: 2,
       numberOfBathroomsTotal: 1,
@@ -92,8 +117,9 @@ export function buildVacationRentalJsonLd() {
       },
       occupancy: {
         "@type": "QuantitativeValue",
-        maxValue: 6,
+        value: MAX_OCCUPANCY,
       },
+      amenityFeature: buildAmenityFeatures(),
     },
   };
 }
