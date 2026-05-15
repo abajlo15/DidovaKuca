@@ -87,13 +87,13 @@ export const hr: Messages = {
       stayTitle: "Pravila za boravak djece",
       stayText1: "U objektu mogu boraviti djeca svih dobi.",
       stayText2:
-        "Za točne informacije o kapacitetu i cijenama javite se domaćinu s brojem djece i njihovom dobi.",
+        "Za prikaz točnih cijena i informacija o kapacitetu navedite broj djece koja putuju s vama i njihovu dob u upitu za rezervaciju.",
       bedsTitle: "Pravila o dječjim krevetima i pomoćnim ležajevima",
       ageRange: "0 – 3 godine",
       cotLabel: "Dječji krevet na zahtjev",
       cotFree: "Besplatno",
       bedsNote1:
-        "Broj dopuštenih dječjih kreveta ovisi o raspoloživosti. Za više informacija kontaktirajte domaćina.",
+        "Broj dopuštenih dječjih kreveta ovisi o raspoloživosti. Za više informacija kontaktirajte domaćina putem kontakta na stranici.",
       bedsNote2: "U ovom objektu nema dostupnih pomoćnih ležajeva.",
       bedsNote3: "Svi dječji kreveti ovise o raspoloživosti.",
     },

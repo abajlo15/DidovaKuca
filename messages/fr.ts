@@ -341,9 +341,9 @@ export const fr: Messages = {
         type: "simple",
         icon: "info",
         label: "Annulation / paiement anticipé",
-        main:
-          "Les conditions d'annulation et de paiement sont convenues directement avec l'hôte lors de la réservation.",
-        note: "Pour une demande, envoyez les dates de séjour et le nombre de voyageurs via les contacts sur la page.",
+        main: "Les politiques d'annulation et de paiement anticipé varient selon le type d'hébergement. ",
+        link: { text: "Saisissez vos dates de séjour", href: "#kontakt" },
+        mainSuffix: " et convenez des conditions directement avec l'hôte.",
       },
       {
         id: "children",
@@ -384,13 +384,13 @@ export const fr: Messages = {
       stayTitle: "Règles pour le séjour des enfants",
       stayText1: "Des enfants de tous âges peuvent séjourner dans l'établissement.",
       stayText2:
-        "Pour des informations précises sur la capacité et les tarifs, contactez l'hôte en indiquant le nombre d'enfants et leur âge.",
+        "Pour des tarifs et une capacité précis, indiquez dans votre demande de réservation le nombre d'enfants qui voyagent avec vous et leur âge.",
       bedsTitle: "Règles concernant les lits bébé et lits supplémentaires",
       ageRange: "0 – 3 ans",
       cotLabel: "Lit bébé sur demande",
       cotFree: "Gratuit",
       bedsNote1:
-        "Le nombre de lits bébé autorisés dépend de la disponibilité. Pour plus d'informations, contactez l'hôte.",
+        "Le nombre de lits bébé autorisés dépend de la disponibilité. Pour plus d'informations, contactez l'hôte via la section contact de cette page.",
       bedsNote2: "Aucun lit supplémentaire n'est disponible dans cet établissement.",
       bedsNote3: "Tous les lits bébé sont soumis à disponibilité.",
     },

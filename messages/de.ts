@@ -341,9 +341,9 @@ export const de: Messages = {
         type: "simple",
         icon: "info",
         label: "Stornierung / Vorauszahlung",
-        main:
-          "Stornierungs- und Zahlungsbedingungen werden direkt mit dem Gastgeber bei der Reservierung vereinbart.",
-        note: "Für eine Anfrage senden Sie Aufenthaltsdaten und Gästezahl über den Kontakt auf der Seite.",
+        main: "Stornierungs- und Vorauszahlungsregeln variieren je nach Unterkunftsart. ",
+        link: { text: "Geben Sie Ihre Aufenthaltsdaten ein", href: "#kontakt" },
+        mainSuffix: " und vereinbaren Sie die Bedingungen direkt mit dem Gastgeber.",
       },
       {
         id: "children",
@@ -384,13 +384,13 @@ export const de: Messages = {
       stayTitle: "Regeln für den Aufenthalt von Kindern",
       stayText1: "Kinder jeden Alters können im Objekt übernachten.",
       stayText2:
-        "Für genaue Informationen zu Kapazität und Preisen wenden Sie sich mit der Anzahl der Kinder und deren Alter an den Gastgeber.",
+        "Für genaue Preise und Kapazitätsinformationen geben Sie in Ihrer Buchungsanfrage die Anzahl der mitreisenden Kinder und deren Alter an.",
       bedsTitle: "Regeln für Kinderbetten und Zusatzbetten",
       ageRange: "0 – 3 Jahre",
       cotLabel: "Kinderbett auf Anfrage",
       cotFree: "Kostenlos",
       bedsNote1:
-        "Die Anzahl der erlaubten Kinderbetten hängt von der Verfügbarkeit ab. Für weitere Informationen kontaktieren Sie den Gastgeber.",
+        "Die Anzahl der erlaubten Kinderbetten hängt von der Verfügbarkeit ab. Für weitere Informationen kontaktieren Sie den Gastgeber über den Kontaktbereich auf dieser Seite.",
       bedsNote2: "In diesem Objekt sind keine Zusatzbetten verfügbar.",
       bedsNote3: "Alle Kinderbetten hängen von der Verfügbarkeit ab.",
     },

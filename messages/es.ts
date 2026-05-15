@@ -341,9 +341,9 @@ export const es: Messages = {
         type: "simple",
         icon: "info",
         label: "Cancelación / pago por adelantado",
-        main:
-          "Las condiciones de cancelación y pago se acuerdan directamente con el anfitrión al hacer la reserva.",
-        note: "Para una consulta, envíe las fechas de estancia y el número de huéspedes a través del contacto en la página.",
+        main: "Las políticas de cancelación y pago por adelantado varían según el tipo de alojamiento. ",
+        link: { text: "Introduzca las fechas de estancia", href: "#kontakt" },
+        mainSuffix: " y acuerde las condiciones directamente con el anfitrión.",
       },
       {
         id: "children",
@@ -384,13 +384,13 @@ export const es: Messages = {
       stayTitle: "Normas para la estancia de niños",
       stayText1: "En el establecimiento pueden alojarse niños de todas las edades.",
       stayText2:
-        "Para información precisa sobre capacidad y precios, contacte con el anfitrión indicando el número de niños y su edad.",
+        "Para precios y capacidad exactos, indique en su consulta de reserva el número de niños que viajan con usted y su edad.",
       bedsTitle: "Normas sobre cunas y camas supletorias",
       ageRange: "0 – 3 años",
       cotLabel: "Cuna bajo petición",
       cotFree: "Gratis",
       bedsNote1:
-        "El número de cunas permitidas depende de la disponibilidad. Para más información, contacte con el anfitrión.",
+        "El número de cunas permitidas depende de la disponibilidad. Para más información, contacte con el anfitrión a través de la sección de contacto de esta página.",
       bedsNote2: "No hay camas supletorias disponibles en este establecimiento.",
       bedsNote3: "Todas las cunas están sujetas a disponibilidad.",
     },

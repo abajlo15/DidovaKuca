@@ -18,6 +18,8 @@ export type SimpleRule = HouseRuleSection & {
   type: "simple";
   main: string;
   note?: string;
+  link?: { text: string; href: string };
+  mainSuffix?: string;
 };
 
 export type ChildrenRule = HouseRuleSection & {
@@ -48,8 +50,9 @@ export const houseRulesData: HouseRule[] = [
     icon: "info",
     label: "Otkazivanje / plaćanje unaprijed",
     main:
-      "Uvjeti otkazivanja i plaćanja dogovaraju se izravno s domaćinom prilikom rezervacije.",
-    note: "Za upit pošaljite datume boravka i broj gostiju putem kontakta na stranici.",
+      "Pravila otkazivanja i plaćanja unaprijed razlikuju se ovisno o vrsti smještaja. ",
+    link: { text: "Unesite datume boravka", href: "#kontakt" },
+    mainSuffix: " i dogovorite uvjete izravno s domaćinom.",
   },
   {
     id: "children",

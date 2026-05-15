@@ -341,9 +341,9 @@ export const it: Messages = {
         type: "simple",
         icon: "info",
         label: "Cancellazione / pagamento anticipato",
-        main:
-          "Le condizioni di cancellazione e pagamento si concordano direttamente con l'host al momento della prenotazione.",
-        note: "Per una richiesta inviate le date del soggiorno e il numero di ospiti tramite i contatti sulla pagina.",
+        main: "Le politiche di cancellazione e pagamento anticipato variano in base al tipo di alloggio. ",
+        link: { text: "Inserisci le date del soggiorno", href: "#kontakt" },
+        mainSuffix: " e concorda le condizioni direttamente con l'host.",
       },
       {
         id: "children",
@@ -384,13 +384,13 @@ export const it: Messages = {
       stayTitle: "Regole per il soggiorno dei bambini",
       stayText1: "Nella struttura possono soggiornare bambini di tutte le età.",
       stayText2:
-        "Per informazioni precise su capacità e prezzi contattate l'host indicando il numero di bambini e la loro età.",
+        "Per prezzi e capacità precisi, indicate nella richiesta di prenotazione il numero di bambini che viaggiano con voi e la loro età.",
       bedsTitle: "Regole su culle e letti aggiuntivi",
       ageRange: "0 – 3 anni",
       cotLabel: "Culla su richiesta",
       cotFree: "Gratuita",
       bedsNote1:
-        "Il numero di culle consentite dipende dalla disponibilità. Per maggiori informazioni contattate l'host.",
+        "Il numero di culle consentite dipende dalla disponibilità. Per maggiori informazioni contattate l'host tramite la sezione contatti su questa pagina.",
       bedsNote2: "In questa struttura non sono disponibili letti aggiuntivi.",
       bedsNote3: "Tutte le culle sono soggette a disponibilità.",
     },

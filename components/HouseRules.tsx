@@ -4,7 +4,7 @@ import { useI18n } from "@/components/I18nProvider";
 import type { HouseRule, HouseRuleIcon } from "@/data/houseRules";
 
 function RuleIcon({ type }: { type: HouseRuleIcon }) {
-  const className = "h-5 w-5 shrink-0 text-slate-500";
+  const className = "h-6 w-6 shrink-0 text-slate-500";
 
   switch (type) {
     case "checkin":
@@ -61,12 +61,20 @@ function RuleIcon({ type }: { type: HouseRuleIcon }) {
   }
 }
 
+function CotIcon() {
+  return (
+    <svg className="h-5 w-5 shrink-0 text-slate-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
+      <path d="M2 17h20v2H2v-2zm2-4h16l-1-4H5l-1 4zm1-6h14v2H5V7z" />
+    </svg>
+  );
+}
+
 function ChildrenRuleContent() {
   const { messages } = useI18n();
   const c = messages.houseRules.children;
 
   return (
-    <div className="space-y-4 text-sm leading-6 text-slate-700">
+    <div className="space-y-5 text-base leading-7 text-slate-700">
       <div>
         <p className="font-semibold text-slate-900">{c.stayTitle}</p>
         <p className="mt-2">{c.stayText1}</p>
@@ -75,11 +83,14 @@ function ChildrenRuleContent() {
       <div>
         <p className="font-semibold text-slate-900">{c.bedsTitle}</p>
         <div className="mt-3 overflow-hidden rounded-lg border border-slate-200">
-          <div className="border-b border-slate-200 bg-slate-50 px-4 py-2 text-sm font-semibold text-slate-900">
+          <div className="border-b border-slate-200 bg-slate-50 px-4 py-2.5 text-base font-semibold text-slate-900">
             {c.ageRange}
           </div>
-          <div className="flex items-center justify-between gap-4 px-4 py-3 text-sm">
-            <span className="text-slate-700">{c.cotLabel}</span>
+          <div className="flex items-center justify-between gap-4 px-4 py-3.5">
+            <span className="flex items-center gap-2.5 text-slate-700">
+              <CotIcon />
+              {c.cotLabel}
+            </span>
             <span className="font-semibold text-green-700">{c.cotFree}</span>
           </div>
         </div>
@@ -93,8 +104,16 @@ function ChildrenRuleContent() {
 
 function SimpleRuleContent({ rule }: { rule: Extract<HouseRule, { type: "simple" }> }) {
   return (
-    <div className="text-sm leading-6 text-slate-700">
-      <p className="font-medium text-slate-900">{rule.main}</p>
+    <div className="text-base leading-7 text-slate-700">
+      <p className="font-medium text-slate-900">
+        {rule.main}
+        {rule.link ? (
+          <a href={rule.link.href} className="font-medium text-blue-700 hover:underline">
+            {rule.link.text}
+          </a>
+        ) : null}
+        {rule.mainSuffix ?? null}
+      </p>
       {rule.note ? <p className="mt-2 text-slate-600">{rule.note}</p> : null}
     </div>
   );
@@ -102,10 +121,10 @@ function SimpleRuleContent({ rule }: { rule: Extract<HouseRule, { type: "simple"
 
 function HouseRuleRow({ rule }: { rule: HouseRule }) {
   return (
-    <div className="grid gap-4 border-b border-slate-200 py-6 last:border-b-0 md:grid-cols-[minmax(140px,25%)_1fr] md:gap-8">
+    <div className="grid gap-4 border-b border-slate-200 py-7 last:border-b-0 md:grid-cols-[minmax(160px,28%)_1fr] md:gap-10">
       <div className="flex items-start gap-3">
         <RuleIcon type={rule.icon} />
-        <p className="text-sm font-semibold text-slate-900">{rule.label}</p>
+        <p className="text-base font-semibold text-slate-900">{rule.label}</p>
       </div>
       <div>
         {rule.type === "children" ? <ChildrenRuleContent /> : <SimpleRuleContent rule={rule} />}
@@ -118,7 +137,7 @@ export function HouseRules() {
   const { messages } = useI18n();
 
   return (
-    <div className="overflow-hidden rounded-xl border border-slate-200 bg-white px-4 md:px-6">
+    <div className="overflow-hidden rounded-xl border border-slate-200 bg-white px-5 md:px-7">
       {messages.houseRules.rules.map((rule) => (
         <HouseRuleRow key={rule.id} rule={rule} />
       ))}

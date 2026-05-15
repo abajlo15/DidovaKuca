@@ -341,9 +341,9 @@ export const en: Messages = {
         type: "simple",
         icon: "info",
         label: "Cancellation / prepayment",
-        main:
-          "Cancellation and payment terms are agreed directly with the host when booking.",
-        note: "To inquire, send your stay dates and number of guests via the contact on this page.",
+        main: "Cancellation and prepayment policies vary depending on the type of accommodation. ",
+        link: { text: "Enter your stay dates", href: "#kontakt" },
+        mainSuffix: " and agree terms directly with the host.",
       },
       {
         id: "children",
@@ -384,13 +384,13 @@ export const en: Messages = {
       stayTitle: "Children's stay policy",
       stayText1: "Children of all ages are welcome at the property.",
       stayText2:
-        "For exact capacity and pricing information, contact the host with the number of children and their ages.",
+        "For accurate prices and capacity information, include the number of children travelling with you and their ages in your booking inquiry.",
       bedsTitle: "Cots and extra beds policy",
       ageRange: "0 – 3 years",
       cotLabel: "Cot on request",
       cotFree: "Free",
       bedsNote1:
-        "The number of cots allowed depends on availability. For more information, contact the host.",
+        "The number of cots allowed depends on availability. For more information, contact the host via the contact section on this page.",
       bedsNote2: "No extra beds are available at this property.",
       bedsNote3: "All cots are subject to availability.",
     },

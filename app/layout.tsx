@@ -1,5 +1,7 @@
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { Providers } from "@/components/Providers";
+import { buildVacationRentalJsonLd } from "@/lib/structured-data";
+import { SITE_URL } from "@/lib/site";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -18,23 +20,10 @@ const siteName = "Didova Kuća Arbanasi Zadar";
 const siteDescription =
   "Apartman Didova Kuća u Arbanasima, Zadar – 120 m², privatno dvorište, parking i 2 minute hoda do mora.";
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "VacationRental",
-  name: siteName,
-  url: "https://didova-kuca.com",
-  image: "https://didova-kuca.com/logo.png",
-  description: siteDescription,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Arbanasi",
-    addressLocality: "Zadar",
-    addressCountry: "HR",
-  },
-};
+const jsonLd = buildVacationRentalJsonLd();
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://didova-kuca.com"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: siteName,
     absolute: siteName,

@@ -30,6 +30,10 @@ export type PropertyData = {
   locationLine: string;
   city: string;
   /** Ulica i kućni broj za kartu i navigaciju. */
+  streetAddress: string;
+  postalCode: string;
+  addressRegion: string;
+  /** Puni prikaz adrese (ulica, poštanski broj, grad). */
   address: string;
   tagline: string;
   description: string;
@@ -45,6 +49,9 @@ export const propertyData: PropertyData = {
   brandName: "Didova Kuća",
   locationLine: "Arbanasi · Zadar",
   city: "Zadar",
+  streetAddress: "Put Bajla 2a",
+  postalCode: "23000",
+  addressRegion: "Zadarska županija",
   address: "Put Bajla 2a, 23000 Zadar",
   tagline:
     "Objekt Didova Kuća s pogledom na vrt sadrži smještaj s terasom i popločanim dijelom dvorišta na oko 27 km od znamenitosti Marina Kornati. Ovaj objekt nalazi se na 2 min hoda od znamenitosti Plaža Podbrig te nudi vrt i besplatno privatno parkiralište.\n\nOvaj apartman s klima-uređajem sadrži više spavaćih soba (2), dnevnu sobu, potpuno opremljenu kuhinju s hladnjakom i aparatom za kavu te kupaonicu (1) s tušem i besplatnim toaletnim priborom. Dostupan je TV ravnog ekrana.",

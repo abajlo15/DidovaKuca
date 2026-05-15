@@ -341,9 +341,9 @@ export const pl: Messages = {
         type: "simple",
         icon: "info",
         label: "Anulowanie / przedpłata",
-        main:
-          "Warunki anulowania i płatności są uzgadniane bezpośrednio z gospodarzem podczas rezerwacji.",
-        note: "Aby wysłać zapytanie, podaj terminy pobytu i liczbę gości przez kontakt na stronie.",
+        main: "Zasady anulowania i przedpłaty różnią się w zależności od rodzaju zakwaterowania. ",
+        link: { text: "Podaj daty pobytu", href: "#kontakt" },
+        mainSuffix: " i uzgodnij warunki bezpośrednio z gospodarzem.",
       },
       {
         id: "children",
@@ -384,13 +384,13 @@ export const pl: Messages = {
       stayTitle: "Zasady pobytu dzieci",
       stayText1: "W obiekcie mogą przebywać dzieci w każdym wieku.",
       stayText2:
-        "Aby uzyskać dokładne informacje o pojemności i cenach, skontaktuj się z gospodarzem podając liczbę dzieci i ich wiek.",
+        "Aby uzyskać dokładne ceny i informacje o pojemności, podaj w zapytaniu rezerwacyjnym liczbę podróżujących z Tobą dzieci i ich wiek.",
       bedsTitle: "Zasady dotyczące łóżeczek dziecięcych i dostawek",
       ageRange: "0 – 3 lata",
       cotLabel: "Łóżeczko dziecięce na życzenie",
       cotFree: "Bezpłatnie",
       bedsNote1:
-        "Liczba dozwolonych łóżeczek zależy od dostępności. Aby uzyskać więcej informacji, skontaktuj się z gospodarzem.",
+        "Liczba dozwolonych łóżeczek zależy od dostępności. Aby uzyskać więcej informacji, skontaktuj się z gospodarzem przez sekcję kontakt na tej stronie.",
       bedsNote2: "W tym obiekcie nie ma dostępnych dostawek.",
       bedsNote3: "Wszystkie łóżeczka dziecięce zależą od dostępności.",
     },

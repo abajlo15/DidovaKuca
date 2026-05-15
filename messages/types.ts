@@ -85,6 +85,8 @@ export type Messages = {
           label: string;
           main: string;
           note?: string;
+          link?: { text: string; href: string };
+          mainSuffix?: string;
         }
       | {
           id: string;
